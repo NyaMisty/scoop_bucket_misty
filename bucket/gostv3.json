@@ -1,14 +1,14 @@
 {
-    "version": "v3.3.4-nightly.20261128",
+    "version": "v3.3.3-nightly.20261027",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/go-gost/gost/releases/download/v3.3.4-nightly.20261128/gost_3.3.4-nightly.20261128_windows_amd64.zip",
-            "hash": "f146f82a2400ea4234c287d350e96a10da41a522c35e9bcea599667bcda69015",
+            "url": "https://github.com/go-gost/gost/releases/download/v3.3.3-nightly.20261027/gost_3.3.3-nightly.20261027_windows_amd64.zip",
+            "hash": "f8def2dbb3e3eb78f706252f975a58205b371887439694dc27bd94359d0e9b80",
             "pre_install": "Get-ChildItem \"$dir/gost*.exe\" | Rename-Item -NewName \"$dir/gostv3.exe\""
         },
         "32bit": {
-            "url": "https://github.com/go-gost/gost/releases/download/v3.3.4-nightly.20261128/gost_3.3.4-nightly.20261128_windows_386.zip",
-            "hash": "23ecc5823dc3d6959b6dd9df690c196fa4c22c53133dc89da691da2cd569fb69",
+            "url": "https://github.com/go-gost/gost/releases/download/v3.3.3-nightly.20261027/gost_3.3.3-nightly.20261027_windows_386.zip",
+            "hash": "ee890675830f1e25dccbe1a2a83e63109d46b859332aa9312675d6d90677507a",
             "pre_install": "Get-ChildItem \"$dir/gost*.exe\" | Rename-Item -NewName \"$dir/gostv3.exe\""
         }
     },
