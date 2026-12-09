@@ -1,10 +1,10 @@
 {
     "homepage": "https://rizin.re/",
     "description": "UNIX-like reverse engineering framework and command-line toolset.",
-    "version": "2026-12-08-git.32522-0185cb8b",
+    "version": "2026-12-09-git.32563-b1d3714e",
     "license": "LGPL-3.0-only",
-    "hash": "ce9b0169cbbb62a8e08419d656d4861ebe563b548aade2e046250badee201c4e",
-    "url": "https://ci.appveyor.com/api/buildjobs/4klgixlm78q4x90u/artifacts/rizin-vs2017_64-v0.10.0.zip",
+    "hash": "5ae15bcadd706b0840414e8f1470f804d3fc484ecbc9c51f499b12e1ae13806a",
+    "url": "https://ci.appveyor.com/api/buildjobs/aqna5yp98fc6sn8f/artifacts/rizin-vs2017_64-v0.10.0.zip",
     "extract_dir": "rizin-vs2017_64-v0.10.0",
     "bin": [
         [
