@@ -1,5 +1,5 @@
 {
-    "version": "5.0.1rc0-142-ge0356f212b48",
+    "version": "5.1.0rc0-5697-gbfe43a77535e",
     "description": "A network protocol analyzer that lets you see what’s happening on your network at a microscopic level.",
     "homepage": "https://www.wireshark.org/",
     "license": "GPL-2.0-or-later",
@@ -11,8 +11,8 @@
     "suggest": {
         "Nmap (includes Npcap)": "nmap"
     },
-    "url": "https://www.wireshark.org/download/automated/win64/WiresharkPortable64_5.0.1rc0-142-ge0356f212b48.paf.exe#/dl.7z",
-    "hash": "0c0e04472717c6ecb9558890ba0a5ea30d5b9ae23d13e2f6186caffdbf0280b3",
+    "url": "https://www.wireshark.org/download/automated/win64/WiresharkPortable64_5.1.0rc0-5697-gbfe43a77535e.paf.exe#/dl.7z",
+    "hash": "d3f2cab39728d78261039727ce7a9fc5cd517da8a488094b757680d04c5952e8",
     "bin": [
         "App\\Wireshark\\capinfos.exe",
         "App\\Wireshark\\captype.exe",
