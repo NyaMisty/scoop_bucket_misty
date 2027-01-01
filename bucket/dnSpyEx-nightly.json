@@ -1,16 +1,16 @@
 {
-    "version": "2027-01-01-run894-id53149944944",
+    "version": "2027-01-01-run895-id53212857524",
     "description": "Revival of the well known .NET debugger and assembly editor, dnSpy",
     "homepage": "https://github.com/dnSpyEx/dnSpy",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/dnSpyEx/dnSpy/actions/runs/53149944944/dnSpy-net-win64.zip#/dl.7z",
-            "hash": "4650f2ab9777612b8a88a52066adf27e447e12cb1945e37cf4df84ea3626c7a1"
+            "url": "https://nightly.link/dnSpyEx/dnSpy/actions/runs/53212857524/dnSpy-net-win64.zip#/dl.7z",
+            "hash": "f972e780f76eb54e4a395c8c758661483f19ae5ce710922455668ca58d239701"
         },
         "32bit": {
-            "url": "https://nightly.link/dnSpyEx/dnSpy/actions/runs/53149944944/dnSpy-net-win32.zip#/dl.7z",
-            "hash": "c754b7fb266fca1fd2d8f4fcefbe29319744e3c539252123c9ed22fd59fe9d44"
+            "url": "https://nightly.link/dnSpyEx/dnSpy/actions/runs/53212857524/dnSpy-net-win32.zip#/dl.7z",
+            "hash": "1663b46099b003936b04933f630bb7cd9dc64c46fd9cb86499223b6f09ae2988"
         }
     },
     "bin": [
